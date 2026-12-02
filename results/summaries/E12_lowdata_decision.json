@@ -1,0 +1,40 @@
+{
+  "rule": "planning/E12_LowData_Plan.md",
+  "seeds": [
+    42,
+    123,
+    777,
+    2024,
+    3407
+  ],
+  "decision": {
+    "2%": {
+      "qbn_wins": false,
+      "vs_mlp_pp": -0.14117647058823568,
+      "vs_linear_pp": 0.0,
+      "p_holm_mlp": 1.0,
+      "p_holm_linear": 1.0
+    },
+    "5%": {
+      "qbn_wins": false,
+      "vs_mlp_pp": 0.4235294117647048,
+      "vs_linear_pp": 0.3764705882352959,
+      "p_holm_mlp": 0.9537317244114861,
+      "p_holm_linear": 0.43551242730249834
+    },
+    "10%": {
+      "qbn_wins": false,
+      "vs_mlp_pp": -0.1411764705882379,
+      "vs_linear_pp": -0.5176470588235316,
+      "p_holm_mlp": 1.0,
+      "p_holm_linear": 1.0
+    },
+    "25%": {
+      "qbn_wins": false,
+      "vs_mlp_pp": 0.23529411764706018,
+      "vs_linear_pp": 0.0941176470588223,
+      "p_holm_mlp": 1.0,
+      "p_holm_linear": 1.0
+    }
+  }
+}

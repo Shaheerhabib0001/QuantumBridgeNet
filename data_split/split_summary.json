@@ -1,1 +1,35 @@
-placeholder
+{
+  "n_images": 4245,
+  "n_sources": 2059,
+  "n_groups": 2048,
+  "copies_per_source": {
+    "1": 966,
+    "3": 1093
+  },
+  "per_class_split": {
+    "test": {
+      "bus": 108,
+      "car": 104,
+      "motorcycle": 104,
+      "truck": 109
+    },
+    "train": {
+      "bus": 859,
+      "car": 829,
+      "motorcycle": 833,
+      "truck": 875
+    },
+    "val": {
+      "bus": 107,
+      "car": 103,
+      "motorcycle": 104,
+      "truck": 110
+    }
+  },
+  "merge_hamming": 6,
+  "audit_hamming": 10,
+  "cross_split_near_duplicates": 6,
+  "cross_split_near_duplicates_le4": 0,
+  "groups_crossing_splits": 0,
+  "naive_random_split_leak_rate": 0.7032967032967034
+}

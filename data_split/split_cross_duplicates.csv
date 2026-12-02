@@ -1,0 +1,7 @@
+rel,split,label,nearest_train,train_label,hamming
+car/car147_jpg.rf.02944816d970c46e622d155db245b9df.jpg,val,car,car/car (85).jpg,car,10
+car/car147_jpg.rf.a6c1c6458e02339485ae14c2528856f9.jpg,val,car,car/car (85).jpg,car,10
+motorcycle/2010_004336_jpg.rf.4a802eb24dbf994728a496a304217db3.jpg,test,motorcycle,motorcycle/bike (700).jpg,motorcycle,10
+motorcycle/2010_004336_jpg.rf.bdd3bb6b9632d372725a1d7da983e80f.jpg,test,motorcycle,motorcycle/bike (700).jpg,motorcycle,10
+truck/lorry543_jpeg.rf.ca33a6cf2f288e070bce2c23f97fd72f.jpg,test,truck,bus/8565833304_5524d8dbc4_n_jpg.rf.0310beb7dbe4d44b0524cd15d88937f6.jpg,bus,10
+truck/srilankatruck43_png.rf.f277ba5f3db0eff2d51e2f868b237ff9.jpg,val,truck,truck/srilankatruck140_png.rf.b4f556cc5838e4060ae306ba334604bf.jpg,truck,10

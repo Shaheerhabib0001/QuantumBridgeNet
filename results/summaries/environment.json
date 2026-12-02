@@ -1,1 +1,15 @@
-placeholder
+{
+  "cpu": "Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz",
+  "gpu": null,
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.6",
+  "TORCH_VERSION": "2.8.0",
+  "TV_VERSION": "0.23.0",
+  "PL_VERSION": "0.45.1",
+  "SK_VERSION": "1.9.1",
+  "ULTRA_VERSION": ", Ultralytics 8.3.100",
+  "HW_SENTENCE": "All experiments (feature extraction, training, evaluation and timing) were run on a single laptop: Intel Core i5-8350U, 1.70 GHz (4 cores / 8 threads), 16 GB RAM, no GPU.",
+  "EFF_HW_SENTENCE": "All timings were measured on the laptop described in Section~\\ref{sec:setup}, with four PyTorch threads for the full models and one thread for the trained heads alone.",
+  "EFF_TABLE_NOTE": "Measured on a laptop CPU (Intel Core i5-8350U).",
+  "LIMIT_HW": "a single laptop CPU (Intel Core i5-8350U)"
+}

@@ -1,1 +1,79 @@
-placeholder
+# Experiment configuration for the article
+# "A Hybrid Framework for Object Recognition using Quantum Computing and Deep Learning".
+# All values match Sections 3.2-3.9 and Table 4 of the article.
+
+dataset:
+  name: "Vehicle Dataset (4 Classes [Bus, Car, Bike, Truck])"
+  source: "https://www.kaggle.com/datasets/kavishanweerasinghe/vehicle-dataset-4-classesbus-car-bike-truck"
+  version: 1
+  classes: [bus, car, motorcycle, truck]   # motorcycle = Bike class of the dataset
+  images: 4245
+  source_photographs: 2059
+
+split:
+  procedure: group-level, per class          # see docs/PROTOCOL.md, Section 1
+  fractions: {train: 0.80, val: 0.10, test: 0.10}
+  split_seed: 2026
+  grouping:
+    same_source_photograph: true             # Roboflow copies "<source>_jpg.rf.<hash>.jpg" share one group
+    perceptual_hash: 64-bit DCT pHash (32x32 greyscale, top-left 8x8 DCT block, median threshold)
+    merge_hamming_distance: 6                # union-find within each class
+  audit_hamming_distance: 10
+  resulting_groups: 2048
+  partition_sizes: {train: 3396, val: 424, test: 425}
+
+preprocessing:
+  resize: [224, 224]                         # InceptionV3: [299, 299]
+  interpolation: bilinear
+  normalisation:
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+
+augmentation:                                # training images only
+  horizontal_flip_p: 0.5
+  vertical_flip_p: 0.15
+  rotation_degrees: 20                       # uniform in [-20, +20]
+  colour_jitter: {brightness: 0.3, contrast: 0.3, saturation: 0.2}
+  random_grayscale_p: 0.05
+  augmented_views_per_training_image: 10     # view e is used in epoch e (one fresh augmentation per epoch)
+  validation_and_test: resize and normalise only
+
+encoders:                                    # ImageNet-pre-trained, frozen, inference mode
+  QBN_and_controls: {model: EfficientNetV2-S, input: 224, feature_dim: 1280}
+  HQCNN-ResNet18: {model: ResNet18, input: 224, feature_dim: 512}
+  HQCNN-ResNet50: {model: ResNet50, input: 224, feature_dim: 2048}
+  HQCNN-InceptionV3: {model: InceptionV3, input: 299, feature_dim: 2048}
+
+training:                                    # shared by every model (Table 4)
+  optimiser: Adam
+  betas: [0.9, 0.999]
+  initial_learning_rate: 1.0e-3
+  final_learning_rate: 5.0e-5
+  scheduler: CosineAnnealingLR
+  weight_decay: 1.0e-4
+  label_smoothing: 0.05
+  batch_size: 16
+  epochs: 10
+  early_stopping_patience: 4                 # on validation accuracy
+  precision: FP32
+  imbalance_handling: weighted random sampler + class-weighted loss, w_c = N / n_c
+  model_selection: checkpoint with the best validation accuracy, scored once on the test set
+
+seeds:
+  main_experiments: [42, 123, 777]           # initialisation, sampling and augmentation order
+  low_data_analysis: [42, 123, 777, 2024, 3407]
+  split: 2026
+
+statistics:
+  summary: mean and standard deviation over seeds
+  confidence_interval: two-level percentile bootstrap, 4000 replicates (seed, then test images), 95%
+  paired_tests:
+    - McNemar exact test on per-image correctness, one test per seed
+    - paired t-test over seeds (low-power complement)
+  multiple_comparisons: Holm-Bonferroni
+
+gradient_scan:                               # Section 4.7, Fig. 10; see docs/PROTOCOL.md, Section 5
+  circuit: PennyLane default.qubit, AngleEmbedding + StronglyEntanglingLayers, depth L = n
+  widths: [2, 4, 6, 8, 10, 12]
+  initialisations_per_width: 60
+  batch: 16 test-set encoder features

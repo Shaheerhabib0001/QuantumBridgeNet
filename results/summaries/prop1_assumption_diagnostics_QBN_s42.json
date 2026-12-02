@@ -1,0 +1,14 @@
+{
+  "model": "QBN_s42",
+  "n_test": 425,
+  "min_feature_norm": 7.225632190704346,
+  "median_feature_norm": 9.032841682434082,
+  "share_bypass_units_saturated_(1-tanh^2<0.01)": 0.009411764331161976,
+  "min_1_minus_tanh2": 0.003593921661376953,
+  "median_1_minus_tanh2": 0.321342408657074,
+  "share_gate_units_below_0.01": 0.0,
+  "share_gate_units_above_0.99": 0.0,
+  "median_dL_dz_norm": 0.010156153701245785,
+  "share_samples_dL_dz_below_1e-4": 0.0,
+  "share_samples_dL_dz_below_1e-6": 0.0
+}

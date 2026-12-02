@@ -1,1 +1,86 @@
-placeholder
+video,frame,detector,pred,conf
+video.mp4,2698,yolov8n,truck,0.9653088450431824
+video.mp4,2698,yolov8n,bus,0.8042988777160645
+video.mp4,2698,yolov8n,car,0.9632163643836975
+video.mp4,2698,yolov8n,car,0.7570936679840088
+video.mp4,2698,frcnn,bus,0.9068355560302734
+video.mp4,2698,frcnn,car,0.7977599501609802
+video.mp4,2698,frcnn,truck,0.9555043578147888
+video.mp4,2698,frcnn,car,0.8983268141746521
+video.mp4,2698,frcnn,car,0.9273622035980225
+video.mp4,2698,frcnn,car,0.8690007925033569
+video.mp4,2698,frcnn,motorcycle,0.5498735904693604
+video.mp4,2698,frcnn,car,0.9413206577301025
+video.mp4,2698,frcnn,truck,0.9142833352088928
+video.mp4,2698,frcnn,motorcycle,0.5413069128990173
+video.mp4,2698,frcnn,car,0.9324667453765869
+video.mp4,2698,frcnn,bus,0.7813633680343628
+video.mp4,2698,frcnn,car,0.7506309747695923
+video.mp4,2698,frcnn,motorcycle,0.4566180109977722
+Cars Moving On Road Stock Footage - Free Download.mp4,358,yolov8n,truck,0.9578136801719666
+Cars Moving On Road Stock Footage - Free Download.mp4,358,yolov8n,bus,0.6432332396507263
+Cars Moving On Road Stock Footage - Free Download.mp4,358,yolov8n,truck,0.6195996999740601
+Cars Moving On Road Stock Footage - Free Download.mp4,358,yolov8n,truck,0.918182373046875
+Cars Moving On Road Stock Footage - Free Download.mp4,358,frcnn,truck,0.9391148686408997
+Cars Moving On Road Stock Footage - Free Download.mp4,358,frcnn,bus,0.6432332396507263
+Cars Moving On Road Stock Footage - Free Download.mp4,358,frcnn,truck,0.4799228012561798
+Cars Moving On Road Stock Footage - Free Download.mp4,358,frcnn,motorcycle,0.7474667429924011
+Cars Moving On Road Stock Footage - Free Download.mp4,358,frcnn,truck,0.9682648181915283
+Cars Moving On Road Stock Footage - Free Download.mp4,358,frcnn,truck,0.9228994846343994
+Cars Moving On Road Stock Footage - Free Download.mp4,358,frcnn,bus,0.791165292263031
+Cars Moving On Road Stock Footage - Free Download.mp4,358,frcnn,car,0.8691655397415161
+Cars Moving On Road Stock Footage - Free Download.mp4,358,frcnn,car,0.8263720273971558
+Cars Moving On Road Stock Footage - Free Download.mp4,358,frcnn,bus,0.898733913898468
+Cars Moving On Road Stock Footage - Free Download.mp4,358,frcnn,motorcycle,0.695711076259613
+Sample_Video_HighQuality.mp4,500,yolov8n,car,0.9653591513633728
+Sample_Video_HighQuality.mp4,500,yolov8n,car,0.9381550550460815
+Sample_Video_HighQuality.mp4,500,yolov8n,car,0.8179187774658203
+Sample_Video_HighQuality.mp4,500,yolov8n,car,0.9069005846977234
+Sample_Video_HighQuality.mp4,500,yolov8n,car,0.9388481378555298
+Sample_Video_HighQuality.mp4,500,yolov8n,truck,0.9711353778839111
+Sample_Video_HighQuality.mp4,500,yolov8n,car,0.5058673620223999
+Sample_Video_HighQuality.mp4,500,yolov8n,car,0.8871299624443054
+Sample_Video_HighQuality.mp4,500,yolov8n,truck,0.7392417788505554
+Sample_Video_HighQuality.mp4,500,yolov8n,car,0.9630053043365479
+Sample_Video_HighQuality.mp4,500,yolov8n,truck,0.9141902327537537
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.7643629908561707
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.9353580474853516
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.6066074967384338
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.9654037952423096
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.9228642582893372
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.9114854335784912
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.9034425020217896
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.8974179625511169
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.8748988509178162
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.9492092132568359
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.9598773121833801
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.8484379649162292
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.9348766803741455
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.5407488942146301
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.8105270266532898
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.9651873111724854
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.9651415348052979
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.8387572169303894
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.8625096082687378
+Sample_Video_HighQuality.mp4,500,frcnn,bus,0.9526857733726501
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.9244561791419983
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.895591676235199
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.8925410509109497
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.9240836501121521
+Sample_Video_HighQuality.mp4,500,frcnn,bus,0.5090527534484863
+Sample_Video_HighQuality.mp4,500,frcnn,bus,0.8043991923332214
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.6561695337295532
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.7399045825004578
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.9490236639976501
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.9570581316947937
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.8016482591629028
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.9512426257133484
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.5043632388114929
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.5493984222412109
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.6754885315895081
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.7139818072319031
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.9670683145523071
+Sample_Video_HighQuality.mp4,500,frcnn,car,0.88741534948349
+Sample_Video_HighQuality.mp4,500,frcnn,bus,0.8101905584335327
+Sample_Video_HighQuality.mp4,500,frcnn,truck,0.970745861530304
+Sample_Video_HighQuality.mp4,500,frcnn,bus,0.8139113187789917
